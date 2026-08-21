@@ -1,0 +1,188 @@
+course_id,semester,enrolled,waitlisted,limit,reserved,manalytics_reserved,units,time_slot,instructor,source
+INDENG 115,Fall 2023,117,0,120,103,0,3.0,"Mo, We 01:00 pm  -  01:59 pm",Staff,scraped
+INDENG 120,Fall 2023,137,0,142,38,0,3.0,"Mo, We 02:00 pm  -  02:59 pm",Daniel Pirutinsky,scraped
+INDENG 130,Fall 2023,64,0,75,25,0,3.0,"Tu, Th 02:00 pm  -  03:29 pm","Robert C Leachman, Joo Seung Lee",scraped
+INDENG 142,Fall 2023,202,0,200,160,0,3.0,"Tu, Th 12:30 pm  -  01:59 pm",Paul Grigas,scraped
+INDENG 145,Fall 2023,10,0,20,8,0,3.0,"Mo, We 09:30 am  -  10:59 am","Rajan H Udwani, Ziyang Liu",scraped
+INDENG 160,Fall 2023,78,0,85,22,0,3.0,"Mo, We 11:00 am  -  11:59 am",Javad Lavaei,scraped
+INDENG 162,Fall 2023,79,0,80,22,0,3.0,"Mo, We 10:00 am  -  10:59 am",Dorit S Hochbaum,scraped
+INDENG 166,Fall 2023,100,0,102,83,0,3.0,"Tu, Th 03:30 pm  -  04:59 pm",Rhonda Lee Righter,scraped
+INDENG 171,Fall 2023,27,0,75,19,0,3.0,"Tu, Th 08:00 am  -  09:29 am",Lee Fleming,scraped
+INDENG 172,Fall 2023,150,0,150,23,0,4.0,"Tu, Th 02:00 pm  -  03:29 pm",Daniel Pirutinsky,scraped
+INDENG 174,Fall 2023,72,0,120,49,0,3.0,"Mo, We 09:00 am  -  09:59 am",Zeyu Zheng,scraped
+INDENG 198,Fall 2023,126,0,180,0,0,2.0,Th 06:00 pm  -  07:59 pm,Thibaut Mastrolia,scraped
+INDENG 215,Fall 2023,86,0,87,0,86,3.0,"Mo, We 12:00 pm  -  12:59 pm",Stewart Liu,scraped
+INDENG 221,Fall 2023,90,0,100,55,0,3.0,Th 05:00 pm  -  07:59 pm,Lizeng Zhang,scraped
+INDENG 231,Fall 2023,1,0,1,0,0,3.0,,Staff,scraped
+INDENG 240,Fall 2023,89,0,120,88,0,3.0,"Tu, Th 11:00 am  -  12:29 pm",Stewart Liu,scraped
+INDENG 240,Fall 2023,86,0,110,86,110,3.0,"Tu, Th 02:00 pm  -  03:29 pm",Stewart Liu,scraped
+INDENG 241,Fall 2023,87,0,110,86,110,3.0,Th 05:00 pm  -  07:59 pm,Thibaut Mastrolia,scraped
+INDENG 241,Fall 2023,82,0,110,81,0,3.0,"Mo, We, Fr 12:00 pm  -  12:59 pm",Thibaut Mastrolia,scraped
+INDENG 242,Fall 2023,87,0,87,0,86,3.0,"Tu, Th 12:30 pm  -  01:59 pm",Daniel Pirutinsky,scraped
+INDENG 245,Fall 2023,12,0,25,0,0,3.0,"Mo, We 09:30 am  -  10:59 am","Rajan H Udwani, Ziyang Liu",scraped
+INDENG 250,Fall 2023,21,0,30,19,0,3.0,"Tu, Th 09:30 am  -  10:59 am","Candace Arai Yano, Hannah Lucia Davalos",scraped
+INDENG 262A,Fall 2023,33,0,35,23,0,4.0,We 11:00 am  -  01:59 pm,Ilan Adler,scraped
+INDENG 263A,Fall 2023,38,0,46,21,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Rhonda Lee Righter,scraped
+INDENG 290,Fall 2023,37,0,60,37,0,2.0,Fr 03:00 pm  -  04:59 pm,Svitlana Vyetrenko,scraped
+INDENG 290,Fall 2023,11,0,20,10,0,3.0,"Tu, Th 09:30 am  -  10:59 am","Anil Jayanti Aswani, Sosale Shankar Sastry",scraped
+INDENG 298,Fall 2023,33,0,40,0,0,1.0,Mo 03:00 pm  -  04:59 pm,"Rajan H Udwani, Thibaut Mastrolia",scraped
+INDENG 299,Fall 2023,46,0,45,46,0,1.0,We 03:00 pm  -  03:59 pm,"Alper Atamturk, Diana Chavez",scraped
+INDENG 299,Fall 2023,39,0,45,33,37,1.0,We 05:00 pm  -  05:59 pm,"Alper Atamturk, Diana Chavez",scraped
+INDENG 375,Fall 2023,35,0,60,0,0,2.0,We 04:00 pm  -  05:59 pm,Ken Goldberg,scraped
+INDENG 120,Spring 2024,118,0,120,35,0,3.0,"Mo, We 10:00 am  -  10:59 am",Daniel Pirutinsky,scraped
+INDENG 142A,Spring 2024,197,0,195,163,0,4.0,"Mo, We, Fr 12:00 pm  -  12:59 pm",Stewart Liu,scraped
+INDENG 142B,Spring 2024,19,0,17,7,0,4.0,"Tu, Th 05:00 pm  -  06:29 pm",Paul Grigas,scraped
+INDENG 153,Spring 2024,124,0,121,101,0,3.0,"Mo, We, Fr 01:00 pm  -  01:59 pm","Chiwei Yan, Donghao Ying",scraped
+INDENG 156,Spring 2024,67,0,70,45,0,3.0,"Tu, Th 02:00 pm  -  03:29 pm","Anil Jayanti Aswani, Muyan Jiang, Joo Seung Lee",scraped
+INDENG 160,Spring 2024,82,0,84,56,0,3.0,"Mo, We 12:00 pm  -  12:59 pm",Javad Lavaei,scraped
+INDENG 162,Spring 2024,79,0,80,40,0,3.0,"Mo, We 11:00 am  -  11:59 am",Dorit S Hochbaum,scraped
+INDENG 164,Spring 2024,43,0,45,16,0,3.0,"Mo, We 09:00 am  -  09:59 am",Ying Cui,scraped
+INDENG 165,Spring 2024,129,0,130,103,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Anil Jayanti Aswani,scraped
+INDENG 170,Spring 2024,97,0,100,32,0,3.0,"Tu, Th 08:00 am  -  09:29 am","Carisa Harris, Yishu Yan",scraped
+INDENG 172,Spring 2024,120,0,120,71,0,4.0,"Tu, Th 03:30 pm  -  04:59 pm",Thibaut Mastrolia,scraped
+INDENG 173,Spring 2024,128,0,128,45,0,3.0,"Mo, We 02:00 pm  -  02:59 pm",Zeyu Zheng,scraped
+INDENG 180,Spring 2024,40,0,55,34,0,4.0,Fr 09:00 am  -  10:59 am,Ilan Adler,scraped
+INDENG 198,Spring 2024,110,0,160,0,0,2.0,We 05:00 pm  -  06:59 pm,Thibaut Mastrolia,scraped
+INDENG 215,Spring 2024,50,0,51,40,0,3.0,"Mo, We 01:00 pm  -  01:59 pm",Stewart Liu,scraped
+INDENG 221,Spring 2024,59,0,100,40,65,3.0,Fr 02:00 pm  -  04:59 pm,Ilan Adler,scraped
+INDENG 222,Spring 2024,74,0,75,71,30,3.0,"Tu, Th 09:30 am  -  10:59 am",Thibaut Mastrolia,scraped
+INDENG 223,Spring 2024,35,0,75,30,30,3.0,"Mo, We, Fr 12:00 pm  -  12:59 pm",Xin Guo,scraped
+INDENG 230,Spring 2024,88,0,140,79,80,3.0,"Tu, Th 12:30 pm  -  01:59 pm","Rajan H Udwani, Shruti Penumatsa, Meng Li",scraped
+INDENG 242A,Spring 2024,74,0,74,64,0,4.0,"Tu, Th 02:00 pm  -  03:29 pm",Paul Grigas,scraped
+INDENG 242B,Spring 2024,68,0,70,65,64,4.0,"Tu, Th 05:00 pm  -  06:29 pm",Paul Grigas,scraped
+INDENG 243,Spring 2024,86,0,90,86,90,4.0,"Tu, Th 11:00 am  -  12:29 pm",Daniel Pirutinsky,scraped
+INDENG C253,Spring 2024,34,0,78,31,40,3.0,"Mo, We 05:00 pm  -  06:29 pm","Chiwei Yan, Shuo Sun",scraped
+INDENG 255,Spring 2024,9,0,40,7,0,3.0,"Tu, Th 03:30 am  -  04:59 am",Rajan H Udwani,scraped
+INDENG 256,Spring 2024,59,0,80,59,55,3.0,"Tu, Th 02:00 pm  -  03:29 pm","Anil Jayanti Aswani, Muyan Jiang, Joo Seung Lee",scraped
+INDENG 262B,Spring 2024,28,0,35,15,0,3.0,"Tu, Th 11:00 am  -  12:29 pm",Javad Lavaei,scraped
+INDENG 263B,Spring 2024,19,0,35,0,0,3.0,"Mo, We 09:30 am  -  10:59 am",Xin Guo,scraped
+INDENG 266,Spring 2024,15,0,35,4,0,3.0,"Mo, We 01:30 pm  -  02:59 pm",Dorit S Hochbaum,scraped
+INDENG 290,Spring 2024,28,0,45,19,0,3.0,"Mo, We, Fr 11:00 am  -  11:59 am",Ying Cui,scraped
+INDENG 298,Spring 2024,4,0,20,0,0,1.0,Mo 03:00 pm  -  04:59 pm,"Rajan H Udwani, Zeyu Zheng",scraped
+INDENG 115,Fall 2024,106,0,108,88,0,3.0,"Mo, We 12:00 pm  -  12:59 pm",Ken Goldberg,scraped
+INDENG 120,Fall 2024,108,0,115,45,0,3.0,"Mo, We 10:00 am  -  10:59 am",Daniel Pirutinsky,scraped
+INDENG 130,Fall 2024,56,0,56,18,0,3.0,"Tu, Th 02:00 pm  -  03:29 pm","Robert C Leachman, Tingyu Zhu",scraped
+INDENG 142A,Fall 2024,232,0,245,209,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Paul Grigas,scraped
+INDENG 145,Fall 2024,23,0,25,19,0,3.0,"Tu, Th 05:00 pm  -  06:29 pm",Rajan H Udwani,scraped
+INDENG 150,Fall 2024,36,0,60,21,0,3.0,"Tu, Th 03:30 pm  -  04:59 pm","Candace Arai Yano, Hannah Lucia Davalos",scraped
+INDENG 153,Fall 2024,52,0,50,0,0,3.0,"Mo, We, Fr 10:00 am  -  10:59 am","Chiwei Yan, Denise Cerna",scraped
+INDENG 160,Fall 2024,66,0,67,54,0,3.0,"Mo, We 11:00 am  -  11:59 am",Javad Lavaei,scraped
+INDENG 162,Fall 2024,87,0,85,77,0,3.0,"Mo, We 09:00 am  -  09:59 am",Dorit S Hochbaum,scraped
+INDENG 171,Fall 2024,28,0,45,12,0,3.0,"Tu, Th 08:00 am  -  09:29 am",Lee Fleming,scraped
+INDENG 171,Fall 2024,44,0,50,27,0,3.0,"Tu, Th 09:30 am  -  10:59 am",Lee Fleming,scraped
+INDENG 172,Fall 2024,84,0,84,44,0,4.0,"Tu, Th 02:00 pm  -  03:29 pm",Daniel Pirutinsky,scraped
+INDENG 174,Fall 2024,95,0,95,51,0,3.0,"Mo, We 01:00 pm  -  01:59 pm",Zeyu Zheng,scraped
+INDENG 197,Fall 2024,1,0,1,0,0,1.0,Class #: Class #:,Dorit S Hochbaum,scraped
+INDENG 198,Fall 2024,138,0,160,0,0,1.0,Mo 05:00 pm  -  06:59 pm,Thibaut Mastrolia,scraped
+INDENG 215,Fall 2024,135,0,150,135,150,3.0,"Mo, We 12:00 pm  -  12:59 pm",Phillip Kerger,scraped
+INDENG 221,Fall 2024,75,0,87,36,0,3.0,Fr 02:00 pm  -  04:59 pm,Lizeng Zhang,scraped
+INDENG 240,Fall 2024,88,0,120,83,0,3.0,"Mo, We, Fr 10:00 am  -  10:59 am",Phillip Kerger,scraped
+INDENG 240,Fall 2024,135,0,150,131,150,3.0,"Mo, We, Fr 01:00 pm  -  01:59 pm",Phillip Kerger,scraped
+INDENG 241,Fall 2024,85,0,100,80,0,3.0,"Tu, Th 11:00 am  -  12:29 pm",Thibaut Mastrolia,scraped
+INDENG 241,Fall 2024,134,0,142,131,142,3.0,"Tu, Th 05:00 pm  -  06:29 pm",Thibaut Mastrolia,scraped
+INDENG 242A,Fall 2024,160,0,159,156,145,4.0,Tu 02:00 pm  -  04:59 pm,Ying Cui,scraped
+INDENG 245,Fall 2024,10,0,18,3,0,3.0,"Tu, Th 05:00 pm  -  06:29 pm",Rajan H Udwani,scraped
+INDENG 250,Fall 2024,24,0,35,24,0,3.0,"Tu, Th 11:00 am  -  12:29 pm","Huiwen Jia, Hao Wang",scraped
+INDENG 262A,Fall 2024,35,0,45,26,0,4.0,"Mo, We 11:00 am  -  12:29 pm",Ilan Adler,scraped
+INDENG 263A,Fall 2024,39,0,45,31,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Rhonda Lee Righter,scraped
+INDENG 266,Fall 2024,4,0,35,3,0,3.0,Class #: Class #:,Dorit S Hochbaum,scraped
+INDENG 268,Fall 2024,24,0,45,22,0,3.0,"Mo, We 09:30 am  -  10:59 am",Javad Lavaei,scraped
+INDENG 290,Fall 2024,33,0,45,33,0,2.0,Mo 03:00 pm  -  04:59 pm,"Matteo Santamaria, Alper Atamturk",scraped
+INDENG 298,Fall 2024,27,0,45,27,0,1.0,Mo 03:00 pm  -  04:59 pm,"Rajan H Udwani, Thibaut Mastrolia",scraped
+INDENG 298,Fall 2024,35,0,40,35,40,1.0,We 02:00 pm  -  02:59 pm,"Diana Chavez, Alper Atamturk",scraped
+INDENG 298,Fall 2024,30,0,40,30,40,1.0,We 04:00 pm  -  04:59 pm,"Diana Chavez, Alper Atamturk",scraped
+INDENG 298,Fall 2024,34,0,40,34,40,1.0,Th 02:00 pm  -  02:59 pm,"Diana Chavez, Alper Atamturk",scraped
+INDENG 298,Fall 2024,37,0,40,37,40,1.0,Th 03:00 pm  -  03:59 pm,"Diana Chavez, Alper Atamturk",scraped
+INDENG 375,Fall 2024,21,0,60,13,0,2.0,We 04:00 pm  -  05:59 pm,"Ken Goldberg, Jinghai He",scraped
+INDENG 120,Spring 2025,112,0,120,60,0,3.0,"Mo, We 02:00 pm  -  02:59 pm",Daniel Pirutinsky,scraped
+INDENG 142A,Spring 2025,224,0,225,146,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Phillip Kerger,scraped
+INDENG 142B,Spring 2025,33,0,33,18,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Paul Grigas,scraped
+INDENG 151,Spring 2025,28,0,45,19,0,3.0,"Mo, We 05:00 pm  -  06:29 pm","Huiwen Jia, Grace He",scraped
+INDENG 156,Spring 2025,46,0,48,21,0,3.0,"Mo, We, Fr 12:00 pm  -  12:59 pm","Anil Jayanti Aswani, Ricky Huang, Muyan Jiang",scraped
+INDENG 160,Spring 2025,75,0,75,35,0,3.0,"Mo, We 11:00 am  -  11:59 am",Javad Lavaei,scraped
+INDENG 162,Spring 2025,99,0,100,50,0,3.0,"Mo, We 12:00 pm  -  12:59 pm",Dorit S Hochbaum,scraped
+INDENG 164,Spring 2025,84,0,81,31,0,3.0,"Mo, We 09:00 am  -  09:59 am",Ying Cui,scraped
+INDENG 165,Spring 2025,80,0,85,47,0,4.0,"Tu, Th 02:00 pm  -  03:29 pm",Anil Jayanti Aswani,scraped
+INDENG 166,Spring 2025,53,0,85,27,0,3.0,"Tu, Th 08:00 am  -  09:29 am",Tyler Maxey,scraped
+INDENG 170,Spring 2025,102,0,110,64,0,3.0,"Tu, Th 09:30 am  -  10:59 am","Carisa Harris, Kayla Hoang Le",scraped
+INDENG 172,Spring 2025,69,0,75,27,0,4.0,"Tu, Th 03:30 pm  -  04:59 pm",Daniel Pirutinsky,scraped
+INDENG 173,Spring 2025,114,0,110,58,0,3.0,"Mo, We 02:00 pm  -  02:59 pm",Xin Guo,scraped
+INDENG 180,Spring 2025,44,0,55,39,0,4.0,Fr 09:00 am  -  10:59 am,Ilan Adler,scraped
+INDENG 198,Spring 2025,121,0,150,0,0,2.0,Mo 05:00 pm  -  06:59 pm,Thibaut Mastrolia,scraped
+INDENG 215,Spring 2025,39,0,75,29,0,3.0,"Mo, We 01:00 pm  -  01:59 pm",Ken Goldberg,scraped
+INDENG 221,Spring 2025,74,0,100,49,60,3.0,Fr 02:00 pm  -  04:59 pm,Ilan Adler,scraped
+INDENG 222,Spring 2025,49,0,70,49,26,3.0,"Mo, We 11:00 am  -  11:59 am",Thibaut Mastrolia,scraped
+INDENG 230,Spring 2025,106,0,140,101,90,3.0,"Tu, Th 05:00 pm  -  06:29 pm","Rajan H Udwani, Suho Kang, Shuo Sun",scraped
+INDENG 231,Spring 2025,124,0,118,122,0,3.0,"Mo, We 09:00 am  -  09:59 am",Zeyu Zheng,scraped
+INDENG 242B,Spring 2025,127,0,127,120,95,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Paul Grigas,scraped
+INDENG 243,Spring 2025,136,0,145,136,145,4.0,"Mo, We 05:00 pm  -  06:29 pm",Daniel Pirutinsky,scraped
+INDENG C253,Spring 2025,30,0,80,29,35,3.0,"Mo, We, Fr 01:00 pm  -  01:59 pm","Chiwei Yan, Denise Cerna",scraped
+INDENG 255,Spring 2025,6,0,40,3,0,3.0,"Tu, Th 03:30 pm  -  04:59 pm",Rajan H Udwani,scraped
+INDENG 256,Spring 2025,83,0,90,52,0,3.0,"Mo, We, Fr 12:00 pm  -  12:59 pm","Anil Jayanti Aswani, Ricky Huang, Muyan Jiang",scraped
+INDENG 262B,Spring 2025,32,0,40,21,0,3.0,"Tu, Th 09:30 am  -  10:59 am",Paul Grigas,scraped
+INDENG 263B,Spring 2025,7,0,35,3,0,3.0,"Mo, We 11:30 am  -  12:59 pm",Xin Guo,scraped
+INDENG 267,Spring 2025,10,0,45,10,0,3.0,"Tu, Th 11:00 am  -  12:29 pm",Rhonda Lee Righter,scraped
+INDENG 290,Spring 2025,29,0,35,16,0,3.0,"Mo, We 10:00 am  -  11:29 am",Ying Cui,scraped
+INDENG 290,Spring 2025,54,0,70,52,0,3.0,"Mo, We, Fr 10:00 am  -  10:59 am","Chiwei Yan, Ang Xu",scraped
+INDENG 290,Spring 2025,19,0,35,8,0,3.0,Tu 12:30 pm  -  03:29 pm,Lee Fleming,scraped
+INDENG 298,Spring 2025,7,0,20,0,0,1.0,Mo 03:00 pm  -  04:59 pm,"Rajan H Udwani, Thibaut Mastrolia",scraped
+INDENG 298,Spring 2025,1,0,10,1,0,1.0,We 01:00 pm  -  02:59 pm,Thibaut Mastrolia,scraped
+INDENG 115,Fall 2025,117,0,120,94,0,3.0,"Mo, We 12:00 pm  -  12:59 pm","Wangdong Jia, Xin Guo",scraped
+INDENG 120,Fall 2025,112,0,115,83,0,3.0,"Mo, We 01:00 pm  -  01:59 pm",Daniel Pirutinsky,scraped
+INDENG 130,Fall 2025,27,0,58,0,0,3.0,"Tu, Th 12:30 pm  -  01:59 pm","Robert C Leachman, Taras Goral",scraped
+INDENG 142A,Fall 2025,177,0,200,152,0,4.0,"Tu, Th 05:00 pm  -  06:29 pm",Daniel Pirutinsky,scraped
+INDENG 145,Fall 2025,34,0,39,32,0,3.0,"Tu, Th 09:30 am  -  10:59 am","Rajan H Udwani, Ziyang Liu",scraped
+INDENG 150,Fall 2025,42,0,100,36,0,3.0,"Tu, Th 03:30 pm  -  04:59 pm","Huiwen Jia, Jaewon Jeong, Tonghun Lee",scraped
+INDENG 153,Fall 2025,96,0,120,27,0,3.0,"Mo, We, Fr 01:00 pm  -  01:59 pm","Chiwei Yan, Denise Cerna, Jooseung Lee",scraped
+INDENG 160,Fall 2025,122,0,125,84,0,3.0,"Mo, We 10:00 am  -  10:59 am",Javad Lavaei,scraped
+INDENG 162,Fall 2025,86,0,86,77,0,3.0,"Mo, We 11:00 am  -  11:59 am",Dorit S Hochbaum,scraped
+INDENG 171,Fall 2025,45,0,80,36,0,3.0,"Tu, Th 11:00 am  -  12:29 pm",Lee Fleming,scraped
+INDENG 171,Fall 2025,25,0,40,24,0,3.0,"Tu, Th 09:30 am  -  10:59 am",Lee Fleming,scraped
+INDENG 172,Fall 2025,84,0,83,21,0,4.0,"Tu, Th 11:00 am  -  12:29 pm",Daniel Pirutinsky,scraped
+INDENG 174,Fall 2025,104,0,120,82,0,3.0,"Mo, We 02:00 pm  -  02:59 pm",Zeyu Zheng,scraped
+INDENG 215,Fall 2025,132,3,150,131,150,3.0,"Mo, We 12:00 pm  -  12:59 pm",Phillip Kerger,scraped
+INDENG 221,Fall 2025,93,0,100,59,40,3.0,"Mo, We 05:00 pm  -  06:29 pm",Lizeng Zhang,scraped
+INDENG 240,Fall 2025,57,0,115,57,35,3.0,"Mo, We, Fr 10:00 am  -  10:59 am",Phillip Kerger,scraped
+INDENG 240,Fall 2025,144,1,161,144,129,3.0,"Mo, We, Fr 02:00 pm  -  02:59 pm",Phillip Kerger,scraped
+INDENG 241,Fall 2025,75,1,75,75,0,3.0,"Tu, Th 02:00 pm  -  03:29 pm",Thibaut Mastrolia,scraped
+INDENG 241,Fall 2025,129,0,160,129,125,3.0,"Tu, Th 11:00 am  -  12:29 pm",Thibaut Mastrolia,scraped
+INDENG 242A,Fall 2025,158,0,167,153,139,4.0,"Tu, Th 03:30 pm  -  04:59 pm",Ying Cui,scraped
+INDENG 245,Fall 2025,14,0,40,9,15,3.0,"Tu, Th 09:30 am  -  10:59 am","Rajan H Udwani, Ziyang Liu",scraped
+INDENG 250,Fall 2025,17,0,35,16,0,3.0,"Tu, Th 11:00 am  -  12:29 pm","Huiwen Jia, Suho Kang",scraped
+INDENG 262A,Fall 2025,31,0,45,19,0,4.0,"Tu, Th 12:30 pm  -  01:59 pm",Ilan Adler,scraped
+INDENG 263A,Fall 2025,27,0,45,18,0,4.0,"Mo, We 11:00 am  -  12:29 pm",Zeyu Zheng,scraped
+INDENG 266,Fall 2025,10,0,30,5,0,3.0,"Mo, We 12:30 pm  -  01:59 pm",Dorit S Hochbaum,scraped
+INDENG 290,Fall 2025,35,0,45,7,0,2.0,"Mo, We, Fr 03:00 pm  -  03:59 pm",Lizeng Zhang,scraped
+INDENG 298,Fall 2025,23,0,45,0,0,1.0,Mo 03:00 pm  -  04:59 pm,"Rajan H Udwani, Thibaut Mastrolia",scraped
+INDENG 299,Fall 2025,1,0,4,0,0,1.0,Class #: Class #:,Huiwen Jia,scraped
+INDENG 375,Fall 2025,29,0,45,0,0,2.0,We 09:00 am  -  10:59 am,Lee Fleming,scraped
+INDENG 120,Spring 2026,68,0,75,31,0,3.0,We 03:00 pm  -  04:59 pm,Alberto Gennaro,scraped
+INDENG 142A,Spring 2026,187,0,190,156,0,4.0,"Mo, We, Fr 12:00 pm  -  12:59 pm",Phillip Kerger,scraped
+INDENG 142B,Spring 2026,38,0,39,30,0,4.0,"Tu, Th 05:00 pm  -  06:29 pm",Phillip Kerger,scraped
+INDENG 151,Spring 2026,49,0,70,29,0,3.0,"Mo, We 05:00 pm  -  06:29 pm","Huiwen Jia, Jaewon Jeong",scraped
+INDENG 156,Spring 2026,77,0,85,32,0,3.0,"Tu, Th 12:30 pm  -  01:59 pm","Anil Jayanti Aswani, Muyan Jiang, Sukanya Kudva, Jooseung Lee",scraped
+INDENG 160,Spring 2026,104,0,120,76,0,3.0,"Mo, We 12:00 pm  -  12:59 pm",Javad Lavaei,scraped
+INDENG 162,Spring 2026,91,0,105,44,0,3.0,"Mo, We 02:00 pm  -  02:59 pm",Dorit S Hochbaum,scraped
+INDENG 164,Spring 2026,138,0,140,92,0,3.0,"Mo, We 09:00 am  -  09:59 am",Ying Cui,scraped
+INDENG 165,Spring 2026,101,0,100,80,0,4.0,"Mo, We, Fr 11:00 am  -  11:59 am",Anil Jayanti Aswani,scraped
+INDENG 166,Spring 2026,80,0,90,72,0,3.0,"Mo, We, Fr 10:00 am  -  10:59 am",Rhonda Lee Righter,scraped
+INDENG 170,Spring 2026,79,0,110,64,0,3.0,"Tu, Th 08:00 am  -  09:29 am","Carisa Harris, Aman Mehrotra",scraped
+INDENG 172,Spring 2026,77,0,90,4,0,4.0,"Tu, Th 11:00 am  -  12:29 pm",Daniel Pirutinsky,scraped
+INDENG 173,Spring 2026,107,0,110,94,0,3.0,"Mo, We 01:00 pm  -  01:59 pm",Rhonda Lee Righter,scraped
+INDENG 180,Spring 2026,56,0,52,53,0,4.0,Mo 03:00 pm  -  04:59 pm,Candace Arai Yano,scraped
+INDENG 198,Spring 2026,106,0,150,0,0,2.0,Th 05:00 pm  -  06:59 pm,Thibaut Mastrolia,scraped
+INDENG 222,Spring 2026,47,0,70,26,25,3.0,We 05:00 pm  -  07:59 pm,Thibaut Mastrolia,scraped
+INDENG 223,Spring 2026,54,0,65,42,25,3.0,Mo 05:00 pm  -  07:59 pm,"Matteo Santamaria, Xin Guo",scraped
+INDENG 230,Spring 2026,55,0,130,45,100,3.0,"Tu, Th 03:30 pm  -  04:59 pm","Rajan H Udwani, Shruti Penumatsa, Shuo Sun",scraped
+INDENG 231,Spring 2026,126,0,130,124,100,3.0,"Mo, We 09:00 am  -  09:59 am",Zeyu Zheng,scraped
+INDENG 242B,Spring 2026,141,0,155,136,120,4.0,"Tu, Th 05:00 pm  -  06:29 pm",Phillip Kerger,scraped
+INDENG 243,Spring 2026,130,0,135,130,135,3.0,We 04:00 pm  -  04:59 pm,Daniel Pirutinsky,scraped
+INDENG C253,Spring 2026,67,0,75,0,0,3.0,"Mo, We, Fr 02:00 pm  -  02:59 pm",Chiwei Yan,scraped
+INDENG 256,Spring 2026,34,0,90,34,60,3.0,"Tu, Th 12:30 pm  -  01:59 pm","Anil Jayanti Aswani, Muyan Jiang, Sukanya Kudva, Jooseung Lee",scraped
+INDENG 262B,Spring 2026,13,1,20,10,0,3.0,"Mo, We 10:00 am  -  11:29 am",Javad Lavaei,scraped
+INDENG 263B,Spring 2026,19,0,20,10,0,3.0,"Tu, Th 09:30 am  -  10:59 am",Xin Guo,scraped
+INDENG 290,Spring 2026,24,0,25,14,0,3.0,"Mo, We 11:30 am  -  12:59 pm",Ying Cui,scraped
+INDENG 290,Spring 2026,71,0,75,66,60,3.0,"Mo, We, Fr 01:00 pm  -  01:59 pm",Chiwei Yan,scraped
+INDENG 290,Spring 2026,38,0,48,30,25,3.0,"Tu, Th 02:00 pm  -  03:29 pm",Staff,scraped
+INDENG 298,Spring 2026,3,0,20,2,0,1.0,Mo 03:00 pm  -  04:59 pm,"Rajan H Udwani, Thibaut Mastrolia",scraped
+INDENG 299,Spring 2026,1,0,1,0,0,1.0,Class #: Class #:,Huiwen Jia,scraped
